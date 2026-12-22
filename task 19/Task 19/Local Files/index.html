@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 19 — Tailwind Grid</title>
+    <link rel="stylesheet" href="css/tailwind.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="bg-slate-50 text-slate-800">
+    <!-- ============ Header ============ -->
+    <header class="w-[90%] m-auto pt-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+        <div>
+          <h1 class="text-center md:text-left font-bold text-3xl md:text-4xl bg-[#0f172a] text-yellow-400 w-full md:w-[90%] mx-auto md:mx-0 p-4">
+            Task 19 — Tailwind Grid
+          </h1>
+          <p class="text-center md:text-left text-base md:text-lg text-slate-600 mt-4 w-full md:w-[90%] mx-auto md:mx-0">
+            The 12-column template from the lecture: <span class="font-bold">grid</span>,
+            <span class="font-bold">grid-cols</span>, <span class="font-bold">col-span</span>
+            and the responsive breakpoints sm, md, lg, xl and 2xl.
+          </p>
+        </div>
+        <div class="grid grid-cols-3 gap-3 w-[90%] m-auto md:m-0">
+          <div class="bg-[#0f172a] text-yellow-400 p-4 text-center">
+            <p class="font-bold text-2xl">12</p>
+            <p class="text-xs">columns</p>
+          </div>
+          <div class="bg-[#0f172a] text-yellow-400 p-4 text-center">
+            <p class="font-bold text-2xl">5</p>
+            <p class="text-xs">breakpoints</p>
+          </div>
+          <div class="bg-[#0f172a] text-yellow-400 p-4 text-center">
+            <p class="font-bold text-2xl">1</p>
+            <p class="text-xs">template</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ 1. The 12-column template ============ -->
+    <main class="w-[90%] m-auto mt-12">
+      <h2 class="font-bold text-2xl text-center mb-2">1 — The 12-column template</h2>
+      <p class="text-center text-slate-600 mb-8">
+        2 columns on the phone, 3 on sm, 4 on lg, 6 on xl — the same markup, only the breakpoint changes.
+      </p>
+
+      <div class="w-[90%] m-auto">
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4">
+          <div class="bg-white p-4 text-center">
+            <h3 class="font-bold text-yellow-600">1/12</h3>
+            <p class="text-sm text-slate-500">grid-cols-2</p>
+          </div>
+          <div class="bg-white p-4 text-center">
+            <h3 class="font-bold text-yellow-600">2/12</h3>
+            <p class="text-sm text-slate-500">grid-cols-2</p>
+          </div>
+          <div class="bg-white p-4 text-center">
+            <h3 class="font-bold text-yellow-600">3/12</h3>
+            <p class="text-sm text-slate-500">md:grid-cols-3</p>
+          </div>
+          <div class="bg-white p-4 text-center">
+            <h3 class="font-bold text-yellow-600">4/12</h3>
+            <p class="text-sm text-slate-500">lg:grid-cols-4</p>
+          </div>
+          <div class="bg-white p-4 text-center lg:col-span-2 xl:col-span-1">
+            <h3 class="font-bold text-yellow-600">5/12</h3>
+            <p class="text-sm text-slate-500">lg:col-span-2 xl:col-span-1</p>
+          </div>
+          <div class="bg-white p-4 text-center lg:col-span-2 xl:col-span-1">
+            <h3 class="font-bold text-yellow-600">6/12</h3>
+            <p class="text-sm text-slate-500">lg:col-span-2 xl:col-span-1</p>
+          </div>
+          <div class="bg-white p-4 text-center">
+            <h3 class="font-bold text-yellow-600">7/12</h3>
+            <p class="text-sm text-slate-500">xl:grid-cols-6</p>
+          </div>
+          <div class="bg-white p-4 text-center">
+            <h3 class="font-bold text-yellow-600">8/12</h3>
+            <p class="text-sm text-slate-500">xl:grid-cols-6</p>
+          </div>
+          <div class="bg-white p-4 text-center">
+            <h3 class="font-bold text-yellow-600">9/12</h3>
+            <p class="text-sm text-slate-500">xl:grid-cols-6</p>
+          </div>
+          <div class="bg-white p-4 text-center">
+            <h3 class="font-bold text-yellow-600">10/12</h3>
+            <p class="text-sm text-slate-500">xl:grid-cols-6</p>
+          </div>
+          <div class="bg-white p-4 text-center">
+            <h3 class="font-bold text-yellow-600">11/12</h3>
+            <p class="text-sm text-slate-500">xl:grid-cols-6</p>
+          </div>
+          <div class="bg-white p-4 text-center">
+            <h3 class="font-bold text-yellow-600">12/12</h3>
+            <p class="text-sm text-slate-500">xl:grid-cols-6</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ============ 2. col-span ============ -->
+    <section class="w-[90%] m-auto mt-16">
+      <h2 class="font-bold text-2xl text-center mb-2">2 — col-span</h2>
+      <p class="text-center text-slate-600 mb-8">
+        One cell can take the width of several columns: <span class="font-bold">col-span-3</span> inside
+        <span class="font-bold">grid-cols-9</span>.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-9 gap-4">
+        <div class="bg-[#0f172a] text-yellow-400 p-4 text-center md:col-span-3">
+          <h3 class="font-bold">col-span-3</h3>
+          <p class="text-sm">takes three of the nine columns</p>
+        </div>
+        <div class="bg-white p-4 text-center md:col-span-2">
+          <h3 class="font-bold text-yellow-600">col-span-2</h3>
+          <p class="text-sm text-slate-500">two columns</p>
+        </div>
+        <div class="bg-white p-4 text-center md:col-span-2">
+          <h3 class="font-bold text-yellow-600">col-span-2</h3>
+          <p class="text-sm text-slate-500">two columns</p>
+        </div>
+        <div class="bg-white p-4 text-center md:col-span-2">
+          <h3 class="font-bold text-yellow-600">col-span-2</h3>
+          <p class="text-sm text-slate-500">two columns</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. Breakpoints ============ -->
+    <section class="w-[90%] m-auto mt-16 mb-16">
+      <h2 class="font-bold text-2xl text-center mb-2">3 — Breakpoints</h2>
+      <p class="text-center text-slate-600 mb-8">
+        Tailwind writes the breakpoint as a prefix on the class itself: <span class="font-bold">md:grid-cols-3</span>.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+        <div class="bg-white p-4 text-center">
+          <h3 class="font-bold text-yellow-600">sm</h3>
+          <p class="text-sm text-slate-500">640px</p>
+        </div>
+        <div class="bg-white p-4 text-center">
+          <h3 class="font-bold text-yellow-600">md</h3>
+          <p class="text-sm text-slate-500">768px</p>
+        </div>
+        <div class="bg-white p-4 text-center">
+          <h3 class="font-bold text-yellow-600">lg</h3>
+          <p class="text-sm text-slate-500">1024px</p>
+        </div>
+        <div class="bg-white p-4 text-center">
+          <h3 class="font-bold text-yellow-600">xl</h3>
+          <p class="text-sm text-slate-500">1280px</p>
+        </div>
+        <div class="bg-white p-4 text-center">
+          <h3 class="font-bold text-yellow-600">2xl</h3>
+          <p class="text-sm text-slate-500">1536px</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Footer ============ -->
+    <footer class="bg-[#0f172a] text-yellow-400">
+      <div class="w-[90%] m-auto py-6 grid grid-cols-1 md:grid-cols-2 gap-2 text-center md:text-left">
+        <p class="font-bold">Task 19 — Tailwind Grid</p>
+        <p class="text-sm md:text-right">Ahmed Gaber · Front End Course · Session 19</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

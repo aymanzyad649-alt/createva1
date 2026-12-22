@@ -1,0 +1,3 @@
+/* Small additions on top of the compiled Tailwind build. */
+html { scroll-behavior: smooth; }
+body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; }

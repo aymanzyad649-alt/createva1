@@ -1,0 +1,75 @@
+Task 19 — Lec19 (Tailwind: Intro & Grid)
+أسامي الـ classes اللي أخدناها في المحاضرة — مطلوب تسليمها مع التاسك
+Ahmed Gaber — Front End Course
+================================================================
+
+المحاضر قسّم المحاضرة تلات حاجات: (1) الـ Grid والـ Responsive، (2) الـ Template،
+(3) أسماء الـ classes. الملف ده هو الجزء التالت: كل families الـ classes اللي
+اتكلمنا عنها، مجموعة بنفس ترتيب المحاضرة، والأسماء زي ما هي بالإنجليزي.
+
+1) الـ Grid — أهم جزء في المحاضرة
+----------------------------------------------------------------
+grid                 grid-cols-1 .. grid-cols-12
+col-span-1 .. col-span-12
+gap-0 .. gap-12      gap-x-*        gap-y-*
+w-[90%]              w-[10%]        m-auto         mx-auto
+
+اللي اتكتب في المحاضرة بالظبط:
+<div class="w-[90%] m-auto">
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
+    <div class="lg:col-span-2 xl:col-span-1"> ... </div>
+  </div>
+</div>
+
+2) الـ Responsive — الـ Breakpoints
+----------------------------------------------------------------
+sm:   640px      md:   768px      lg:   1024px
+xl:   1280px     2xl:  1536px
+
+الـ breakpoint بيتكتب قبل الـ class:  md:grid-cols-3   lg:col-span-2   xl:m-10
+وقاعدة الشغل mobile-first: الـ class من غير بادئة للشاشة الصغيرة، والباقي بيزيد فوقها.
+
+3) الـ Spacing — Margin & Padding
+----------------------------------------------------------------
+m-0 .. m-96        mx-auto      my-*        mt-*  mr-*  mb-*  ml-*
+p-0 .. p-96        px-*         py-*        pt-*  pr-*  pb-*  pl-*
+m-12.5             (قيمة بكسر — مثال المحاضر)
+
+4) الـ Sizing
+----------------------------------------------------------------
+w-0 .. w-96        w-full       w-screen     w-auto
+h-0 .. h-96        h-full       h-screen
+w-[90%]            w-[10%]      (قيم بين قوسين مربعين)
+
+5) الـ Typography
+----------------------------------------------------------------
+text-xs  text-sm  text-base  text-lg  text-xl  text-2xl  text-3xl .. text-9xl
+font-thin  font-light  font-normal  font-medium  font-semibold  font-bold  font-black
+text-center   text-right   text-left   text-justify
+leading-*     tracking-*
+
+6) الـ Colors & Background
+----------------------------------------------------------------
+bg-black   bg-white   bg-transparent
+bg-[#000]  bg-[#0f172a]        (قيمة خام بين قوسين)
+text-yellow-400   text-slate-600   text-white
+الألوان بدرجات من 50 لـ 950:  red-50 .. red-950  وهكذا لكل لون
+
+7) الـ Layout & Display
+----------------------------------------------------------------
+block   inline-block   inline   flex   inline-flex   grid   hidden
+items-center   justify-center   justify-between   text-center
+rounded   rounded-lg   rounded-full
+overflow-hidden   overflow-auto
+
+8) الـ Variants — البادئات
+----------------------------------------------------------------
+hover:      focus:      active:      disabled:
+md:         lg:         xl:         2xl:        dark:
+
+مثال من المحاضرة:  lg:m-[18px]    xl:m-10    md:grid-cols-3
+
+9) الـ Arbitrary Values — القوسين المربعين
+----------------------------------------------------------------
+أي قيمة مش في الـ scale بتتكتب بين [ ]:
+w-[90%]   w-[10%]   bg-[#000]   text-[#ddd]   lg:m-[18px]
